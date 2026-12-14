@@ -15,9 +15,6 @@ director:
 groups:
   - label: PhD students
     members:
-      - name: Xiaoxiao Wu
-        image: xiaoxiao-wu.jpg
-        role: Texas Tech University
       - name: Bimal Thapa Magar
         image: bimal-thapa-magar.jpg
         role: Texas Tech University
