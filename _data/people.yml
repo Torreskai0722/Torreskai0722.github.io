@@ -29,6 +29,10 @@ groups:
       - name: Ganesh Adhikari
         image: ganesh-adhikari.jpg
         role: Texas Tech University
+  - label: High school interns
+    members:
+      - name: Ryan Xu
+        role: Stanford Online High School
 
 alumni:
   - name: Aaron Sequeira
